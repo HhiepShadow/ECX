@@ -1,0 +1,11 @@
+yarn nx g @nx/nest:app apps/api-gateway     --no-interactive
+yarn nx g @nx/nest:app apps/auth-service     --no-interactive
+yarn nx g @nx/nest:app apps/user-service      --no-interactive
+yarn nx g @nx/nest:app apps/product-service    --no-interactive
+yarn nx g @nx/nest:app apps/inventory-service   --no-interactive
+yarn nx g @nx/nest:app apps/cart-service         --no-interactive
+yarn nx g @nx/nest:app apps/order-service         --no-interactive
+yarn nx g @nx/nest:app apps/payment-service        --no-interactive
+yarn nx g @nx/nest:app apps/notification-service    --no-interactive
+yarn nx g @nx/nest:app apps/review-service           --no-interactive
+yarn nx g @nx/nest:app apps/search-service             --no-interactive

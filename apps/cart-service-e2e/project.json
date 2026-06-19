@@ -1,0 +1,17 @@
+{
+  "name": "cart-service-e2e",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "implicitDependencies": ["cart-service"],
+  "projectType": "application",
+  "targets": {
+    "e2e": {
+      "executor": "@nx/jest:jest",
+      "outputs": ["{workspaceRoot}/coverage/{e2eProjectRoot}"],
+      "options": {
+        "jestConfig": "apps/cart-service-e2e/jest.config.cts",
+        "passWithNoTests": true
+      },
+      "dependsOn": ["cart-service:build", "cart-service:serve"]
+    }
+  }
+}
